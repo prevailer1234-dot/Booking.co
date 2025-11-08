@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BOOKIN.CO — Luxury Apartment Booking</title>
+  <meta name="description" content="BOOKIN.CO — Verified apartments, flexible pricing, 24/7 support." />
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- If you have a logo image, replace the text below with:
+           <a href="index.html" class="brand"><img src="images/logo.png" alt="BOOKIN.CO"></a>
+      -->
+      <a class="brand" href="index.html">BOOKIN.<span>CO</span></a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="apartments.html" class="find-apartment">Find Apartments</a>
+        <a href="booking.html">Book Now</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Stay in comfort. Book with confidence.</h1>
+      <p class="lead">Verified listings • Flexible pricing • 24/7 support • Secure payments</p>
+
+      <form id="heroSearch" class="search-form" onsubmit="event.preventDefault(); location.href='apartments.html'">
+        <input type="text" placeholder="City or neighbourhood (e.g. Lekki, Lagos)">
+        <select>
+          <option value="">Any price</option>
+          <option value="0-50k">₦0 - ₦50,000</option>
+          <option value="50k-100k">₦50,000 - ₦100,000</option>
+          <option value="100k+">₦100,000+</option>
+        </select>
+        <button class="btn gold" type="submit">Find Apartment</button>
+      </form>
+
+      <div class="hero-ctas">
+        <a class="btn outline" href="apartments.html">Browse Apartments</a>
+        <a class="btn gold" href="booking.html">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features container">
+    <div class="feature card dark">
+      <h3>Verified Listings</h3>
+      <p>Every property is verified by our local team so you know what to expect.</p>
+    </div>
+    <div class="feature card dark">
+      <h3>Flexible Pricing</h3>
+      <p>Daily, weekly, or monthly rates — choose what works for you.</p>
+    </div>
+    <div class="feature card dark">
+      <h3>24/7 Support</h3>
+      <p>Our support team is available anytime to help with bookings and stays.</p>
+    </div>
+    <div class="feature card dark">
+      <h3>Secure Payment</h3>
+      <p>Encrypted transactions and optional third-party payment providers.</p>
+    </div>
+  </section>
+
+  <!-- FEATURED APARTMENTS -->
+  <section class="section container">
+    <div class="section-header">
+      <h2>Featured Apartments</h2>
+      <a href="apartments.html" class="btn outline">View all</a>
+    </div>
+
+    <div class="apartment-grid">
+      <article class="apartment-card dark">
+        <div class="apt-avatar">A1</div>
+        <div class="card-body">
+          <h4>Victoria Island Suite</h4>
+          <p class="meta">Lekki • 2 beds • Ocean view</p>
+          <p class="price">₦150,000 / night</p>
+          <div class="card-actions">
+            <a class="btn gold" href="booking.html">Book Now</a>
+            <a class="btn outline" href="apartments.html">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="apartment-card dark">
+        <div class="apt-avatar">A2</div>
+        <div class="card-body">
+          <h4>Orientals Hotel</h4>
+          <p class="meta">Ikoyi • 3 beds • Private pool</p>
+          <p class="price">₦220,000 / night</p>
+          <div class="card-actions">
+            <a class="btn gold" href="booking.html">Book Now</a>
+            <a class="btn outline" href="apartments.html">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="apartment-card dark">
+        <div class="apt-avatar">A3</div>
+        <div class="card-body">
+          <h4>Lekki Peninsular hotel</h4>
+          <p class="meta">Lekki • 1 bed • Smart home</p>
+          <p class="price">₦95,000 / night</p>
+          <div class="card-actions">
+            <a class="btn gold" href="booking.html">Book Now</a>
+            <a class="btn outline" href="apartments.html">Details</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how container">
+    <h2>How it works</h2>
+    <div class="how-grid">
+      <div class="how-step card dark">
+        <strong>1</strong>
+        <h4>Search</h4>
+        <p>Find listings by city, date, or price.</p>
+      </div>
+      <div class="how-step card dark">
+        <strong>2</strong>
+        <h4>Compare</h4>
+        <p>Compare amenities, reviews and pricing at a glance.</p>
+      </div>
+      <div class="how-step card dark">
+        <strong>3</strong>
+        <h4>Book</h4>
+        <p>Secure checkout with encrypted payment options.</p>
+      </div>
+      <div class="how-step card dark">
+        <strong>4</strong>
+        <h4>Stay</h4>
+        <p>Check in and enjoy. Rate and review after your stay.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews container">
+    <h2>What guests say</h2>
+    <div class="reviews-grid">
+      <blockquote class="card dark">"The listing matched the photos and the host was responsive." <cite>— Ada M.</cite></blockquote>
+      <blockquote class="card dark">"Smooth booking process and excellent support." <cite>— Emeka D.</cite></blockquote>
+      <blockquote class="card dark">"Perfect for business travel — fast Wi-Fi and quiet rooms." <cite>— Chidi O.</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter container">
+    <h3>Get deals and updates</h3>
+    <form id="newsletterForm" class="newsletter-form">
+      <input id="newsletterEmail" type="email" placeholder="Your email address">
+      <button class="btn gold" type="submit">Subscribe</button>
+    </form>
+    <p id="newsletterMsg" class="muted"></p>
+  </section>
+
+  <!-- AI ASSISTANT (floating) -->
+  <div id="ai-assistant">
+    <div class="ai-header">BOOKIN.CO Assistant</div>
+    <div class="ai-messages" aria-live="informative"></div>
+    <div class="ai-controls">
+      <input id="ai-input" type="text" placeholder="Ask about bookings, pricing or policies">
+      <button id="ai-send" class="btn gold">Send</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>BOOKIN.CO</h4>
+        <p class="muted">Luxury stays • Verified listings</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+    <div class="center muted">© <span id="year"></span> BOOKIN.CO — All rights reserved</div>
+  </footer>
+</body>
+</html>

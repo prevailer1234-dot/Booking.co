@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Find Apartments — BOOKIN.CO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">BOOKIN.<span>CO</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="apartments.html">Find Apartments</a>
+        <a href="booking.html">Book Now</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="menu-toggle">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <h1>Find Apartments</h1>
+      <p class="lead">Filter by city, price and amenities.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="filters">
+      <input id="filterLocation" type="text" placeholder="Search city or location">
+      <select id="filterPrice">
+        <option value="all">All prices</option>
+        <option value="0-50000">₦0 - ₦50,000</option>
+        <option value="50000-100000">₦50,000 - ₦100,000</option>
+        <option value="100000+">₦100,000+</option>
+      </select>
+      <select id="filterBeds">
+        <option value="all">Any beds</option>
+        <option value="1">1 bed</option>
+        <option value="2">2 beds</option>
+        <option value="3">3+ beds</option>
+      </select>
+      <button id="applyFilters" class="btn small gold">Apply</button>
+      <button id="resetFilters" class="btn small outline">Reset</button>
+    </section>
+
+    <section id="listings" class="apartment-grid">
+      <!-- JS will populate cards from sample data -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>Company</h4><a href="about.html">About</a></div>
+      <div><h4>Support</h4><a href="faq.html">FAQ</a></div>
+      <div><h4>Contact</h4><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
+
+

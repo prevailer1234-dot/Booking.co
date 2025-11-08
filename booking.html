@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book Now — BOOKIN.CO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">BOOKIN.<span>CO</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="apartments.html">Find Apartments</a>
+        <a href="booking.html">Book Now</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <h1>Book Your Stay</h1>
+      <p class="lead">Complete your booking details below.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <form id="bookingForm" class="contact-card">
+      <h3>Booking Details</h3>
+
+      <label>Full name</label>
+      <input id="guestName" type="text" placeholder="Your full name" required>
+
+      <label>Email</label>
+      <input id="guestEmail" type="email" placeholder="you@example.com" required>
+
+      <label>Select apartment</label>
+      <select id="selectApartment" required>
+        <option value="">Choose apartment</option>
+        <option>Victoria Island Suite — ₦150,000/night</option>
+        <option>Ikoyi Penthouse — ₦220,000/night</option>
+        <option>Lekki Smart Loft — ₦95,000/night</option>
+      </select>
+
+      <div class="form-row">
+        <div>
+          <label>Check-in</label>
+          <input id="checkIn" type="date" required>
+        </div>
+        <div>
+          <label>Check-out</label>
+          <input id="checkOut" type="date" required>
+        </div>
+      </div>
+
+      <label>Guests</label>
+      <input id="guests" type="number" min="1" value="1">
+
+      <label>Notes (optional)</label>
+      <textarea id="notes" rows="4" placeholder="Any special requests"></textarea>
+
+      <div class="price-summary muted" id="estimate">Estimated total: —</div>
+
+      <div style="margin-top:12px;">
+        <button class="btn gold" type="submit">Confirm Booking</button>
+        <button id="saveDraft" type="button" class="btn outline">Save Draft</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>Company</h4><a href="about.html">About</a></div>
+      <div><h4>Support</h4><a href="faq.html">FAQ</a></div>
+    </div>
+  </footer>
+</body>
+</html>

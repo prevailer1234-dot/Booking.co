@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — BOOKIN.CO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">BOOKIN.<span>CO</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="apartments.html">Find Apartments</a>
+        <a href="booking.html">Book Now</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <h1>Contact our team</h1>
+      <p class="lead">Questions, bookings or partnerships — we’re here to help.</p>
+    </div>
+  </section>
+
+  <main class="container contact-main">
+    <div class="contact-grid">
+      <div>
+        <div class="contact-card card dark">
+          <h3>Send us a message</h3>
+          <form id="contactForm">
+            <label>Full name</label>
+            <input id="name" type="text" required>
+            <label>Email</label>
+            <input id="email" type="email" required>
+            <label>Subject</label>
+            <input id="subject" type="text">
+            <label>Message</label>
+            <textarea id="message" rows="5" required></textarea>
+            <div style="margin-top:12px">
+              <button class="btn gold" type="submit">Send Message</button>
+              <button id="clearMsgs" type="button" class="btn outline">Clear saved messages</button>
+            </div>
+          </form>
+        </div>
+
+        <div style="margin-top:18px;">
+          <h3>Received messages</h3>
+          <div id="messageList" class="message-grid"></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="contact-card card dark">
+          <h4>Office</h4>
+          <p>14 Lekki Phase 1, Lagos, Nigeria</p>
+          <p><strong>Phone:</strong> +234 809 555 1188</p>
+          <p><strong>Email:</strong> support@bookin.co</p>
+        </div>
+
+        <div class="contact-card card dark" style="margin-top:14px">
+          <h4>Legal</h4>
+          <a href="terms.html" class="active">Terms</a><br>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </aside>
+    </div>
+
+    <section style="margin-top:22px">
+      <h3>Our Location</h3>
+      <div class="map-card card">
+        <div style="width:100%;height:0;padding-bottom:40%;position:relative">
+          <iframe title="BOOKIN.CO Office Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.948104095793!2d3.472895174942896!3d6.417268325837338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf4d8f2767b03%3A0x4b9a7b4c08b4d8b5!2sLekki%20Phase%201%2C%20Lagos!5e0!3m2!1sen!2sng!4v1673824592440!5m2!1sen!2sng" style="border:0;position:absolute;top:0;left:0;width:100%;height:100%" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>Legal</h4><a href="terms.html" class="active">Terms</a><a href="privacy.html">Privacy</a></div>
+      <div><h4>Support</h4><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
